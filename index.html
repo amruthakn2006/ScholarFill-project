@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"> <!--this is called the HTML opening tag,it tells the browser that our HTML document starts here , all the webpages HTML content is written inside this tag. lang=language it is an html attribute it tells the browser which language the webpages uses and en=english it tells the browser that the main language of our webpage is english-->
+    <head>
+        <meta charset="UTF-8"> <!--here meta provide extra information about the webpage charset means character set it tells the browser how to read letters and symbols and  UTF8 means a character encoding that suppourts english,kannada,hindi and also mau other languages , along with symbols-->
+        <meta name="viewport"  
+     content ="width=device-width, initial-scale=1.0"><!--meta name viewport is the most imporrtant line for making our website mobile friendly here name  is an attribute and viewport means the visible area of a webpage on a device screen  -->
+     <!--content tells the browser how to control the webpages display width means width of the webpage , here initial scale means initial zoom level . 1.0 means 100% zoom when the page first opens-->
+     <title>ScholorFill - Scholorship Assistant</title>
+     <link rel="stylesheet" href="style.css"> <!--link connects an external resources to our HTML Document , rel defines the relationship stylesheet means it tells the browser that the linked file is a css stylesheet , and href means specifeies the location or path of the file and style.css means the name of our css file-->
+     </head>
+     <body>
+        <!--header section-->
+        <header>
+            <h1>ScholorFill</h1>
+            <p>Smart Scholorship Application Assistant</p>
+        </header>
+        <!--Navigation Section-->
+        <nav><!--it helps user to move between different sections of our website real world example Think about a college website at the top you might see hime,About,Courses,and contact this is called a navigation menu-->
+            <a href="#dashboard">Dashboard</a><!--here #dashboard points to an HTML eleemnt with the ID dashboard where dashboard is the text displayed to the user -->
+            <a href="#documents">My Documents</a>
+            <a href="#applications">Applications</a>
+            <a href="#profile">My Profile</a>
+        </nav>
+     
+     <!--Dashboard Section-->
+     <Section id="dashboard"><!--Section creats a separate section on the webpage id=dashboard connects this section to your dashboard navigation link-->
+        <h2>Welcome to scholorFill</h2><!--displays the heading-->
+        <p><!--displays the paragraph-->
+            Your Smart Scholorship Application
+             Assistant.
+            Upload your documents and let 
+            ScholorFill
+            help you fill scholorship forms automatically.
+
+        </p>
+        <button>Get Started</button><!--creats a clickable button-->
+     </Section>
+     <!--Document Upload Section-->
+     <section id="documents">
+        <h2>Upload your Documents</h2>
+        <p>
+            Upload your educational and personal
+            documents to fill scholorship forms.
+        </p>
+        <label>Select Scholorship</label><!--placeholder displays guidance inside the text box and label describes the input field-->
+        <input type="text"
+               placeholder = "Enter scholorship name"><!--for the above line explaination input type=txt means allows the user to enter a scholorship name-->
+               <br><br>
+               <label>Upload Your Document:</label>
+               <input type="file"
+               accept=".pdf,.jpg,.jpeg,.png"><!--input type=file means allows the user to select a file, accept means specifies the accepted file types  -->
+               <br><br>
+               <button>Upload Document</button>
+     </section>
+     <!--Applications section-->
+     <section id="applications"><!--id=applications connects the section to the application navigation link-->
+        <h2>My Applications</h2>
+        <p>Track your scholorship applications here.</p>
+        <div><!--groups related content together-->
+            <h3>No Applications Yet</h3><!--displays the smaller heading-->
+            <p>Your applicaions will appear here.</p>
+        </div>
+     </section>
+
+     <!--My Profile Section-->
+     <section id="profile">
+        <h2>My profile</h2>
+        <p>Enter your basic student details.</p>
+        <label>Student Name:</label>
+        <input type="text" placeholder="Enter Your name">
+        <br><br>
+        <label>Email Address:</label>
+        <input type="email" placeholder="Enter Your email">
+        <br><br>
+        <label>College Name:</label>
+        <input type="text" placeholder="Enter your college">
+        <br><br>
+        <label>Course:</label>
+        <input type="text" placeholder="Enter your course">
+        <br><br>
+        <button>Save profile</button>
+     </section>
+     <!--Footer Section-->
+     <footer>
+        <p> 2026 Scholorfill. All Rights Reaserved.</p>
+        <p>Smart Scholorship Application Assistant</p>
+     </footer>
+     </body>
+    <!--type="text" accepts the text,  type="email" accepts an email address,  placeholder=shows temporary guidance inside an input box-->
+    <!--Your navigation link alreday uses href="#profile",so id="profile" connects it to this section-->
+
